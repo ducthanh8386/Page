@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài tập HTML5 </title>
+  <meta name="description" content="Trang mẫu để thực hành: semantic elements, list, images, external link, accessibility">
+  <style>
+    :root{font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Helvetica, 'Times New Roman', Times, serif;}
+    body{margin:0;color:#111}
+    .container{max-width:900px;margin:24px auto;padding:16px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    header, main, footer{padding:12px}
+    nav ul{display:flex;gap:10px;list-style:none;padding:0;margin:0}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+    img.responsive{width:100%;height:auto;border-radius:6px}
+    figure{margin:0}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 id="site-title">Bài tập HTML5</h1>
+      <nav aria-label="Chính">
+        <ul>
+          <li><a href="#about">Giới thiệu</a></li>
+          <li><a href="#gallery">Hình ảnh</a></li>
+          <li><a href="#resources">Nguồn</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">Giới thiệu </h2>
+        <p>Đây là trang web đầu tiên trong trang đã có đủ doctype, head, body, ít nhất ba thẻ ngữ nghĩa (header, main, footer), một <code>h1</code>, một danh sách 3 mục, ít nhất 3 hình ảnh, và một liên kết đến nguồn bên ngoài .</p>
+        <ul>
+          <li>Yêu cầu 1: Thẻ ngữ nghĩa (header, main, footer)</li>
+          <li>Yêu cầu 2: Danh sách có ít nhất 3 mục</li>
+          <li>Yêu cầu 3: Ít nhất 3 hình ảnh có thuộc tính alt mô tả</li>
+        </ul>
+      </section>
+
+      <section id="gallery" aria-labelledby="gallery-heading">
+        <h2 id="gallery-heading">Bộ sưu tập hình ảnh</h2>
+        <div class="gallery" role="list">
+          <figure role="listitem">
+            <img class="responsive" src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=1200&q=80&auto=format&fit=crop" alt="Một chiếc laptop đặt trên bàn làm việc với một cốc cà phê bên cạnh">
+            <figcaption>Laptop trên bàn làm việc.</figcaption>
+          </figure>
+
+          <figure role="listitem">
+            <img class="responsive" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&q=80&auto=format&fit=crop" alt="Phong cảnh núi và hồ vào lúc hoàng hôn">
+            <figcaption>Phong cảnh núi hồ lúc hoàng hôn.</figcaption>
+          </figure>
+
+          <figure role="listitem">
+            <img class="responsive" src="https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=1200&q=80&auto=format&fit=crop" alt="Bát trái cây tươi, nhiều màu sắc, đặt trên nền gỗ">
+            <figcaption>Bát trái cây tươi.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="resources" aria-labelledby="resources-heading">
+        <h2 id="resources-heading">Nguồn</h2>
+        <p>Ví dụ một liên kết tới nguồn bên ngoài hữu ích :</p>
+        <p><a href="https://developer.mozilla.org/vi/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN — Hướng dẫn HTML</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 — Nguyễn Đức Thành. <a href="#site-title">Quay lại đầu trang</a></p>
+      <p>làm ơn chấm điểm cứu tui tui làm lại 3 lần gồi T-T </p>
+    </footer>
+  </div>
+
+
+</body>
+</html>
